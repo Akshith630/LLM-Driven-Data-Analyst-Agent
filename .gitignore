@@ -1,0 +1,19 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# Python
+_pycache_/
+*.pyc
+.venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models
+data/*.csv
+!data/sample*
+models/
+artifacts/
